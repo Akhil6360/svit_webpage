@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SVIT Web Page</title>
+</head>
+
+<body>
+
+<h1>SVIT College</h1>
+
+<h2>Department</h2>
+<p>Computer Science and Engineering</p>
+
+<h2>Mission</h2>
+<p>To provide quality education and develop skilled engineers with strong technical knowledge.</p>
+
+<h2>Vision</h2>
+<p>To become a center of excellence in engineering education and research.</p>
+
+<!-- Image -->
+<img src="svit.jpg" width="1096" height="400" usemap="#svitmap">
+
+<!-- Image Map -->
+<map name="svitmap">
+
+<!-- Left Side -->
+<area shape="rect" coords="0,0,548,400"
+href="https://www.flipkart.com" target="_blank">
+
+<!-- Right Side -->
+<area shape="rect" coords="548,0,1096,400"
+href="https://www.amazon.com" target="_blank">
+
+</map>
+
+</body>
+</html>
